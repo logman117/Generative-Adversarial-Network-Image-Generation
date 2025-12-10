@@ -162,8 +162,14 @@ For portfolio-quality results, train for 50+ epochs on CelebA or STL-10.
 ## Hardware Requirements
 
 - **GPU**: NVIDIA GPU with 8GB+ VRAM recommended
-- **CUDA**: 12.0+ for best performance
+- **CUDA**: 12.8+ for RTX 5080/Blackwell architecture
 - **RAM**: 16GB+ for larger datasets (CelebA)
+
+### RTX 5080 Setup (Blackwell Architecture)
+```bash
+# Install PyTorch nightly with CUDA 12.8 support
+pip install --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
+```
 
 Note: WGAN-GP gradient penalty is incompatible with mixed precision training. The script automatically disables AMP when using WGAN-GP.
 
@@ -256,6 +262,6 @@ Despite image quality limitations, this project showcases:
 
 ## Status
 
-**COMPLETE** - Ready for portfolio use.
+**COMPLETE** - 109 tests passing. Ready for portfolio use.
 
 The MNIST/Fashion-MNIST results produce cleaner outputs due to simpler data. CIFAR-10 demonstrates RGB/multi-class capability with expected DCGAN limitations documented above.
