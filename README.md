@@ -47,7 +47,12 @@ python main.py --list-datasets
 ## Project Structure
 
 ```
-16.1_image_generation/
+Generative-Adversarial-Network-Image-Generation/
+├── .gitignore
+├── LICENSE
+├── README.md
+├── requirements.txt
+├── main.py                   # Training script
 ├── src/
 │   ├── models/
 │   │   ├── generator.py      # Generator & DCGANGenerator
@@ -62,10 +67,8 @@ python main.py --list-datasets
 │       ├── data.py           # Dataset loaders
 │       └── visualization.py  # Image grids, training curves
 ├── tests/                    # 109 TDD tests
-├── results/                  # Generated samples, checkpoints
-├── main.py                   # Training script
-├── requirements.txt
-└── README.md
+├── data/                     (gitignored, downloaded at runtime)
+└── results/                  (gitignored, regenerable via main.py)
 ```
 
 ## Training Options
@@ -162,10 +165,10 @@ For portfolio-quality results, train for 50+ epochs on CelebA or STL-10.
 ## Hardware Requirements
 
 - **GPU**: NVIDIA GPU with 8GB+ VRAM recommended
-- **CUDA**: 12.8+ for RTX 5080/Blackwell architecture
+- **CUDA**: 12.8+ for RTX 5090 FE/Blackwell architecture
 - **RAM**: 16GB+ for larger datasets (CelebA)
 
-### RTX 5080 Setup (Blackwell Architecture)
+### RTX 5090 FE Setup (Blackwell Architecture)
 ```bash
 # Install PyTorch nightly with CUDA 12.8 support
 pip install --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128

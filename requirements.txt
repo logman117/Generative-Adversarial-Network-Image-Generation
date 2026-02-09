@@ -1,4 +1,4 @@
-# PyTorch with CUDA 12.8 support for RTX 5080 (Blackwell architecture)
+# PyTorch with CUDA 12.8 support for RTX 5090 FE (Blackwell architecture)
 # Install with: pip install --pre torch torchvision --index-url https://download.pytorch.org/whl/nightly/cu128
 torch>=2.0.0
 torchvision>=0.15.0
